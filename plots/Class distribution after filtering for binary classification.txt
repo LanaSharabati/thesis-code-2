@@ -1,0 +1,4 @@
+Class distribution after filtering for binary classification
+ germline_classification
+BenignLikely benign            77785
+PathogenicLikely pathogenic    40058

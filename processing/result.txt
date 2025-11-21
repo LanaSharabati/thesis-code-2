@@ -1,0 +1,22 @@
+--- Starting Feature Engineering ---
+BLOSUM score feature added.
+One-hot encoding for 'amino_acid' applied.
+Integer encoding for 'mutation' applied.
+Data with new features saved to: C:\Users\Asus\Desktop\Thisis_codes\data\processed\data_with_features.csv
+--- Feature Engineering Complete ---
+
+--- Starting Feature Selection ---
+Dropped low-variance columns: ['ptm_phosphorylation']
+Dropped highly correlated allele frequency columns: ['ExAC', '1000Genomes_30X', 'GnomAD_exomes', 'TOPMED', 'GnomAD_genomes']
+Remaining features after selection: 55
+--- Feature Selection Complete ---
+
+--- Starting Data Splitting ---
+Training set shape: X_train=(94171, 47), y_train=(94171,)
+Testing set shape: X_test=(23543, 47), y_test=(23543,)
+--- Data Splitting Complete ---
+
+--- Saving Final Train and Test Sets ---
+X_train saved to: C:\Users\Asus\Desktop\Thisis_codes\data\processed\X_train.csv
+X_test saved to: C:\Users\Asus\Desktop\Thisis_codes\data\processed\X_test.csv
+--- Files Saved Successfully ---

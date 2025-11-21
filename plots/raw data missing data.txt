@@ -1,0 +1,59 @@
+--- Generating Missingness Heatmap for Raw Data ---
+--- Light mode visualization style has been set with VIRIDIS palette. ---
+--- Backgrounds: WHITE / Axis & Title Text: BLACK ---
+c:\users\asus\desktop\thisis_codes\generate_report.py:96: DtypeWarning: Columns (8) have mixed types. Specify dtype option on import or set low_memory=False.
+  raw_data = pd.read_csv(RAW_DATA_FILE)
+Loaded raw data with shape: (988329, 49)
+Plot saved to: plots\missing_data_in_raw_dataset.png
+
+VariationID                             0
+AlleleID(s)                             0
+gene_name                               0
+entry_name                              0
+amino_acid                              0
+mutation                                0
+affected_amino_acid_position            0
+germline_classification                 0
+chrom                                  36
+pos                                    36
+REF                                    39
+ALT                                    39
+rs                                    481
+AF_ESP                             117843
+AF_1000G                           117843
+AF_EXAC                            117843
+ExAC                                53403
+dbGaP_PopFreq                       30211
+SGDP_PRJ                            94256
+TOMMO                               91511
+1000Genomes_30X                     75804
+GnomAD_exomes                       59042
+TOPMED                              52242
+Estonian                           102137
+FINRISK                            109699
+GnomAD_genomes                      52682
+pssm_score                              0
+flDPnn_score                           27
+PSIPRED_strand                          0
+PSIPRED_helix                           0
+DFLpredScore                            0
+ASAquick_normscore                      0
+DisoDNAscore                            0
+DisoPROscore                            0
+DisoRNAscore                            0
+DRNApredDNAscore                      102
+DRNApredRNAscore                      102
+SCRIBERscore                            0
+MoRFchibiScore                          0
+MMseq2_conservation_score               0
+ptm_phosphorylation                     0
+ptm_Glycosylation                       0
+ptm_Ubiquitination                      0
+ptm_SUMOylation                         0
+ptm_Acetylation                         0
+ptm_Methylation                         0
+ptm_Pyrrolidone_carboxylic_acid         0
+ptm_Palmitoylation                      0
+ptm_Hydroxylation                       0
+germline_classification_binary          0
+dtype: int64

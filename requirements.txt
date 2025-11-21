@@ -1,0 +1,8 @@
+pandas
+typing-extensions
+biopython
+scikit-learn
+seaborn
+matplotlib
+imbalanced-learn
+ipython

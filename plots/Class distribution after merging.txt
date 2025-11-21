@@ -1,0 +1,6 @@
+Class distribution after merging:
+ germline_classification
+Uncertain significance                          828022
+Benign/Likely benign                             77785
+Conflicting classifications of pathogenicity     42464
+Pathogenic/Likely pathogenic                     40058

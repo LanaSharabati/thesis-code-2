@@ -1,0 +1,10 @@
+--- Raw Data Class Distribution Report ---
+germline_classification
+Uncertain significance                          828022
+Likely benign                                    47427
+Conflicting classifications of pathogenicity     42464
+Benign                                           22089
+Likely pathogenic                                18467
+Pathogenic                                       15927
+Benign/Likely benign                              8269
+Pathogenic/Likely pathogenic                      5664
